@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://refitmy.com/sitemap.xml
